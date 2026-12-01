@@ -80,8 +80,8 @@ Path of Building is an offline Path of Exile build planner. It combines a passiv
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [PathOfBuilding-Community-x64.7z](../../releases) | Run installer → launch Path of Building |
-| **Linux x64** | [PathOfBuilding-Community-Linux-x64.run](../../releases) | `chmod +x` → run installer |
+| **Windows x64** | [Path-of-Exile-Build-Planner-x64.7z](../../releases) | Run installer → launch Path of Building |
+| **Linux x64** | [Path-of-Exile-Build-Planner-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 
 ## License
 
